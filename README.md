@@ -1,2 +1,2 @@
-# Gamza.github.io
-info gamza
+# GamzaCompany
+info GamzaCompany
